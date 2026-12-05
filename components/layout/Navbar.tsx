@@ -190,7 +190,7 @@ export default function Navbar() {
               animate={{ y: 0 }}
               exit={{ y: "-100%" }}
               transition={{ type: "spring", stiffness: 120 }}
-              className="bg-white w-full p-6 rounded-b-3xl"
+              className="bg-white w-full p-6 rounded-b-3xl text-black"
             >
               <div className="flex justify-between items-center mb-6">
                 <span className="text-xl font-bold">Menu</span>
@@ -218,7 +218,7 @@ export default function Navbar() {
                 >
                   Contact
                 </Link>
-                {customerChecked && (customer ? <><span className="text-sm font-semibold text-gray-500">Signed in as {customer.name}</span><button onClick={() => void signOut()} className="w-fit rounded-full border border-gray-200 px-5 py-2.5 text-base font-semibold text-gray-800">Sign out</button></> : <><Link href="/signin" onClick={() => setMobileOpen(false)} className="text-lg font-medium">Sign in</Link><Link href="/signup" onClick={() => setMobileOpen(false)} className="w-fit rounded-full bg-orange-500 px-5 py-2.5 text-base font-semibold text-white">Join us</Link></>)}
+                {customerChecked && (customer ? <><span className="text-sm font-semibold text-black">Signed in as {customer.name}</span><button onClick={() => void signOut()} className="w-fit rounded-full border border-gray-200 px-5 py-2.5 text-base font-semibold text-black">Sign out</button></> : <><Link href="/signin" onClick={() => setMobileOpen(false)} className="text-lg font-medium">Sign in</Link><Link href="/signup" onClick={() => setMobileOpen(false)} className="w-fit rounded-full bg-orange-500 px-5 py-2.5 text-base font-semibold text-white">Join us</Link></>)}
               </div>
             </motion.div>
           </motion.div>
